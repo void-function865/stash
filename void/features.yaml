@@ -17,7 +17,7 @@
 # the commits unique to the dependent branch are applied (so the shared base is
 # not applied twice).
 
-stable_base: v0.32.0
+stable_base: v0.32.1
 upstream_repo: stashapp/stash
 fork_repo: void-function865/stash
 upstream_remote: origin
@@ -25,7 +25,7 @@ fork_remote: fork
 
 features:
   - name: Rating keyboard shortcuts for lightbox images
-    status: open-pr
+    status: merged
     issue: 5616
     pr: 7088
     branch: void/rating
